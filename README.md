@@ -1,6 +1,6 @@
 <h1 align="center">Peakweek</h1>
 
-<p align="center">Training, form and recovery from intervals.icu, on your iPhone.</p>
+<p align="center">Training, form and recovery on your iPhone and Mac.</p>
 
 <p align="center"><a href="https://peakweek-app.github.io/en/">Website</a> · <a href="https://peakweek-app.github.io/en/support.html">Help</a> · <a href="https://peakweek-app.github.io/en/privacy.html">Privacy</a> · <a href="https://peakweek-app.github.io/">Deutsch</a></p>
 
